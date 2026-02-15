@@ -10,3 +10,5 @@ SyntaxError: expected ':'
 3
 4
 5
+>>> print("done with for loop now")
+done with for loop now
